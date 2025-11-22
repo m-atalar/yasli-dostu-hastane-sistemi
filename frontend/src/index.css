@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #0056b3;
+    --color-secondary: #f8f9fa;
+    --color-accent: #d63384;
+    --color-text: #212529;
+    --text-xl-base: 1.25rem;
+}
+
+body {
+    @apply text-text bg-secondary text-[length:--text-xl-base];
+    font-family: 'Arial', sans-serif;
+    /* Simple, readable font */
+}
+
+h1,
+h2,
+h3 {
+    @apply font-bold;
+}

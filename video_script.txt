@@ -1,0 +1,13 @@
+Merhaba! Karşınızda, yaşlılarımız için özel olarak tasarlanmış Hastane Yönetim Sistemi.
+
+Bu sistem, büyük yazıları, yüksek kontrastlı renkleri ve sade arayüzü ile teknolojiyi herkes için erişilebilir kılıyor.
+
+Giriş yapmak çok kolay. Sadece TC kimlik numaranızı ve şifrenizi girin.
+
+Ana menüde ihtiyacınız olan her şey elinizin altında. Karmaşık menüler yok, sadece net seçenekler var.
+
+Randevu almak hiç bu kadar kolay olmamıştı. Bölümünüzü ve doktorunuzu seçin, saati belirleyin ve onaylayın. İşte bu kadar!
+
+Reçetelerinizi ve tahlil sonuçlarınızı tek bir tıkla, okunaklı bir şekilde görüntüleyebilirsiniz.
+
+Sağlığınız bizim için değerli. Teknolojiyi sizin için sadeleştirdik.
